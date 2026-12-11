@@ -1,0 +1,23 @@
+/* .badge — petite étiquette (Vegan, Nouveau, Complet, Plus que 3 places, statut)
+   Couleur + texte : l'information n'est jamais portée par la couleur seule. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0.125rem var(--space-2);
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+
+  &.badge--vegan   { color: var(--color-vegan); }
+  &.badge--nouveau { color: var(--color-new); }
+  &.badge--warning { color: var(--color-warning); }
+  &.badge--success { color: var(--color-success); }
+  &.badge--complet,
+  &.badge--error   { color: var(--color-error); }
+  &.badge--neutral { color: var(--color-text-muted); }
+}

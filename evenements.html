@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Événements — Qahwa</title>
+  <meta name="description" content="Les lectures, rencontres d'auteurs et ateliers organisés à Qahwa, café-librairie de la médina de Tunis.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>
+        </svg>
+        Qahwa
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="evenements.html" aria-current="page">Événements</a></li>
+          <li><a class="nav__link" href="reservation.html">Réserver</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions"></div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="page-head">
+      <div class="container">
+        <h1>Événements</h1>
+        <p class="page-intro">Lectures, rencontres d'auteurs et ateliers, chaque semaine au café. Programme du 15 décembre 2026 au 30 janvier 2027.</p>
+      </div>
+    </div>
+    <div class="container" data-events>
+      <ul class="filter-bar" data-events-filters aria-label="Filtrer par type d'événement" hidden></ul>
+      <p class="filter-bar__count" data-events-count>21 événements au programme</p>
+      <ul class="event-list" data-events-list>
+        <li>
+          <article class="event-item" data-type="lecture">
+            <time class="event-item__date" datetime="2026-12-15T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">15</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Soirée poésie : Abou el Kacem Chebbi</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Lecture à voix haute des poèmes de Chebbi, en arabe et en traduction française, suivie d&#x27;un échange autour d&#x27;un thé.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 3 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-15-soiree-poesie-abou-el-kacem-chebbi">Réserver<span class="visually-hidden"> : Soirée poésie : Abou el Kacem Chebbi</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2026-12-17T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">17</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Leïla Ben Amor : « Les Toits de la médina »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Leïla Ben Amor</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Leïla Ben Amor présente « Les Toits de la médina », premier roman sur trois générations de femmes d&#x27;une même maison. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 2 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-17-rencontre-leila-ben-amor-toits-medina">Réserver<span class="visually-hidden"> : Rencontre avec Leïla Ben Amor : « Les Toits de la médina »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="atelier">
+            <time class="event-item__date" datetime="2026-12-19T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">19</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Atelier latte art</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Sami Trabelsi</span>
+                <span>35,000 DT</span>
+                <span>8 places</span>
+              </p>
+              <p class="event-item__text">Apprenez à dessiner un cœur et une feuille dans la mousse de lait avec notre barista.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">5 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-19-atelier-latte-art">Réserver<span class="visually-hidden"> : Atelier latte art</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="lecture">
+            <time class="event-item__date" datetime="2026-12-22T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">22</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Contes de la médina</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Une conteuse fait revivre les légendes des souks et des palais de Tunis. Pour petits et grands.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">15 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-22-contes-medina">Réserver<span class="visually-hidden"> : Contes de la médina</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="rencontre">
+            <time class="event-item__date" datetime="2026-12-24T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">24</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Karim Haddad : « Café noir, encre bleue »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Karim Haddad</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Karim Haddad présente « Café noir, encre bleue », recueil de chroniques écrites dans les cafés de Tunis. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Rencontre avec Karim Haddad : « Café noir, encre bleue »</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="atelier">
+            <time class="event-item__date" datetime="2026-12-26T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">26</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Initiation à la calligraphie arabe</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Amel Jaziri</span>
+                <span>40,000 DT</span>
+                <span>10 places</span>
+              </p>
+              <p class="event-item__text">Calame, encre et premières lettres en style naskh. Matériel fourni.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Initiation à la calligraphie arabe</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="lecture">
+            <time class="event-item__date" datetime="2026-12-29T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">29</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Lecture : nouvelles tunisiennes contemporaines</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Trois comédiens lisent des extraits de nouvelles d&#x27;auteurs tunisiens d&#x27;aujourd&#x27;hui.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">30 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-29-lecture-nouvelles-tunisiennes-contemporaines">Réserver<span class="visually-hidden"> : Lecture : nouvelles tunisiennes contemporaines</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2026-12-31T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">31</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Nour Belhaj : « La Fille du potier de Nabeul »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Nour Belhaj</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Nour Belhaj présente « La Fille du potier de Nabeul », roman jeunesse sur l&#x27;artisanat tunisien. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">8 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-31-rencontre-nour-belhaj-fille-potier-nabeul">Réserver<span class="visually-hidden"> : Rencontre avec Nour Belhaj : « La Fille du potier de Nabeul »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="atelier">
+            <time class="event-item__date" datetime="2027-01-02T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">2</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Dégustation : cafés du monde</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Sami Trabelsi</span>
+                <span>25,000 DT</span>
+                <span>12 places</span>
+              </p>
+              <p class="event-item__text">Éthiopie, Colombie, Yémen : comparez quatre cafés et apprenez à reconnaître leurs arômes.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Dégustation : cafés du monde</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="lecture">
+            <time class="event-item__date" datetime="2027-01-05T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">5</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Poésie arabe en musique</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Lecture de poèmes accompagnée au oud par un musicien du conservatoire.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 3 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-05-poesie-arabe-musique">Réserver<span class="visually-hidden"> : Poésie arabe en musique</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2027-01-07T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">7</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Hichem Saïdi : « Carthage, mode d&#x27;emploi »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Hichem Saïdi</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Hichem Saïdi présente « Carthage, mode d&#x27;emploi », essai illustré pour redécouvrir l&#x27;histoire de Carthage. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">8 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-07-rencontre-hichem-saidi-carthage-emploi">Réserver<span class="visually-hidden"> : Rencontre avec Hichem Saïdi : « Carthage, mode d&#x27;emploi »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="atelier">
+            <time class="event-item__date" datetime="2027-01-09T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">9</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Atelier pâtisserie : makroudh maison</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Youssef Mejri</span>
+                <span>45,000 DT</span>
+                <span>8 places</span>
+              </p>
+              <p class="event-item__text">Préparez et emportez vos makroudh avec notre pâtissier Youssef.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Atelier pâtisserie : makroudh maison</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="lecture">
+            <time class="event-item__date" datetime="2027-01-12T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">12</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Club de lecture : « La Saison de la migration vers le Nord »</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Discussion du roman de Tayeb Salih. Le livre est disponible à la librairie.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">8 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-12-club-lecture-saison-migration-vers-nord">Réserver<span class="visually-hidden"> : Club de lecture : « La Saison de la migration vers le Nord »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2027-01-14T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">14</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Sarra Mansour : « Les Recettes de ma grand-mère »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Sarra Mansour</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Sarra Mansour présente « Les Recettes de ma grand-mère », livre de cuisine tunisienne familiale. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 2 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-14-rencontre-sarra-mansour-recettes-grand-mere">Réserver<span class="visually-hidden"> : Rencontre avec Sarra Mansour : « Les Recettes de ma grand-mère »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="atelier">
+            <time class="event-item__date" datetime="2027-01-16T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">16</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Atelier d&#x27;écriture : raconter sa ville</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Amel Jaziri</span>
+                <span>20,000 DT</span>
+                <span>12 places</span>
+              </p>
+              <p class="event-item__text">Exercices guidés pour écrire un court texte sur un lieu de Tunis.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Atelier d&#x27;écriture : raconter sa ville</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="lecture">
+            <time class="event-item__date" datetime="2027-01-19T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">19</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Lecture bilingue : Mahmoud Darwich</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Les poèmes de Darwich lus en arabe puis en français, avec une présentation de leur contexte.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Lecture bilingue : Mahmoud Darwich</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2027-01-21T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">21</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Walid Kefi : « Le Dernier Tram »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Walid Kefi</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Walid Kefi présente « Le Dernier Tram », polar qui se déroule dans le Tunis des années 1990. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">5 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-21-rencontre-walid-kefi-dernier-tram">Réserver<span class="visually-hidden"> : Rencontre avec Walid Kefi : « Le Dernier Tram »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="atelier">
+            <time class="event-item__date" datetime="2027-01-23T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">23</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Préparer le café turc au zezwa</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Sami Trabelsi</span>
+                <span>25,000 DT</span>
+                <span>10 places</span>
+              </p>
+              <p class="event-item__text">Mouture, dosage, mousse : tous les secrets d&#x27;un vrai café turc.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">5 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-23-preparer-cafe-turc-zezwa">Réserver<span class="visually-hidden"> : Préparer le café turc au zezwa</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="lecture">
+            <time class="event-item__date" datetime="2027-01-26T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">26</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h2 class="event-item__title">Club de lecture : « L&#x27;Étranger » d&#x27;Albert Camus</h2>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Échange libre autour du roman. Venez avec vos passages préférés.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Club de lecture : « L&#x27;Étranger » d&#x27;Albert Camus</span></button>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2027-01-28T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">28</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h2 class="event-item__title">Rencontre avec Rim Zouari : « Écrire au soleil »</h2>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Rim Zouari</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Rim Zouari présente « Écrire au soleil », guide d&#x27;écriture créative. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 2 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2027-01-28-rencontre-rim-zouari-ecrire-soleil">Réserver<span class="visually-hidden"> : Rencontre avec Rim Zouari : « Écrire au soleil »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item event-item--complet" data-type="atelier">
+            <time class="event-item__date" datetime="2027-01-30T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">30</span>
+              <span class="event-item__month">janv.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h2 class="event-item__title">Reliure japonaise : créer son carnet</h2>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Amel Jaziri</span>
+                <span>40,000 DT</span>
+                <span>8 places</span>
+              </p>
+              <p class="event-item__text">Fabriquez un carnet cousu main avec des papiers artisanaux.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--complet">Complet</span>
+              <button class="button button--primary button--small" type="button" disabled>Complet<span class="visually-hidden"> : Reliure japonaise : créer son carnet</span></button>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <aside class="notice notice--info mt-4" aria-labelledby="bon-titre">
+        <h2 id="bon-titre">Bon à savoir</h2>
+        <p>Les lectures et rencontres sont gratuites, sur réservation. Les ateliers (8 à 12 places) se règlent sur place.
+          Les auteurs invités sont fictifs ; les livres des clubs de lecture sont bien réels.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="pied-adresse">
+          <h2 class="site-footer__title" id="pied-adresse">Qahwa</h2>
+          <address>
+            12, rue des Libraires<br>
+            Médina, 1008 Tunis<br>
+            <a href="tel:+21671000000">+216 71 000 000</a><br>
+            <a href="mailto:bonjour@qahwa.example">bonjour@qahwa.example</a>
+          </address>
+        </section>
+        <section aria-labelledby="pied-horaires">
+          <h2 class="site-footer__title" id="pied-horaires">Horaires</h2>
+          <dl class="site-footer__hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+        </section>
+        <nav aria-labelledby="pied-liens">
+          <h2 class="site-footer__title" id="pied-liens">Liens</h2>
+          <ul class="site-footer__list">
+            <li><a href="menu.html">Le menu</a></li>
+            <li><a href="evenements.html">Le programme des événements</a></li>
+            <li><a href="reservation.html">Réserver une table</a></li>
+            <li><a href="a-propos.html#acces">Plan d'accès</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__bottom">© <span data-year>2026</span> Qahwa — café-librairie fictif, projet étudiant. Adresse, téléphone et personnes sont inventés.</p>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="annonces"></div>
+</body>
+</html>

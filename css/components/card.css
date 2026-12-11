@@ -1,0 +1,111 @@
+/* .card — carte d'un plat (menu, accueil, « Vous aimerez aussi »)
+   Container query : la carte s'adapte à la largeur de SA colonne, pas de l'écran.
+   Le parent .card-grid déclare container-type sur chaque cellule. */
+.card-grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  padding: 0;
+  list-style: none;
+
+  & > li { container-type: inline-size; }
+}
+
+.card {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  block-size: 100%;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: translate var(--duration-base), box-shadow var(--duration-base);
+
+  /* Micro-interaction : élévation au survol ou quand le lien a le focus */
+  &:hover, &:focus-within {
+    translate: 0 -4px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  &.card--featured { border-color: var(--color-primary); }
+
+  /* Carte large : image à gauche, texte à droite */
+  @container (width >= 30rem) {
+    grid-template-columns: 12rem 1fr;
+    grid-template-rows: auto;
+  }
+}
+
+.card__picture { block-size: 100%; }
+
+.card__media {
+  aspect-ratio: 4 / 3;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  background: var(--color-surface-alt);
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.card__title {
+  font-size: var(--font-size-400);
+
+  /* Lien étiré : toute la carte est cliquable, un seul arrêt de tabulation */
+  & a {
+    color: inherit;
+    text-decoration: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+    &:focus-visible { outline: none; }
+  }
+}
+
+/* Le focus du lien étiré est reporté sur la carte entière */
+.card:has(.card__title a:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.card__price {
+  flex: none;
+  font-weight: 600;
+  color: var(--color-primary-hover);
+  white-space: nowrap;
+}
+
+.card__text {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-200);
+}
+
+.card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-block-start: auto;
+  padding: 0;
+  list-style: none;
+}
+
+/* Grille de 3 cartes (accueil) : pas de colonne vide sur grand écran */
+.card-grid.card-grid--3 {
+  @media (width >= 48rem) { grid-template-columns: repeat(3, 1fr); }
+}

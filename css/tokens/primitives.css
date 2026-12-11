@@ -1,0 +1,53 @@
+/* NIVEAU 1 — Tokens primitifs : les valeurs brutes de la charte.
+   Nommés d'après ce qu'ils SONT (brun 700), pas d'après leur usage.
+   Les composants ne doivent JAMAIS les utiliser directement. */
+:root {
+  /* Palette café */
+  --brown-50:  #faf6f1;  /* crème (fond clair) */
+  --brown-100: #f0e6da;  /* lait */
+  --brown-200: #e2d2bf;
+  --brown-300: #c9a98a;  /* caramel */
+  --brown-500: #8b5e3c;  /* café au lait */
+  --brown-700: #5a3a22;  /* espresso */
+  --brown-800: #3d2717;
+  --brown-850: #34210f;  /* surface alternative en sombre */
+  --brown-900: #2b1b10;  /* grain torréfié (fond sombre) */
+  --olive-500: #59672b;  /* accent : olivier (assombri pour ≥ 4.5:1 sur tous les fonds clairs) */
+  --olive-300: #b5c27a;
+  --red-600:   #b3261e;  /* erreurs */
+  --red-300:   #f2b8b5;
+  --amber-700: #8a4b00;  /* avertissement (places limitées) */
+  --amber-200: #f6d28b;
+  --green-700: #2f6b2f;  /* succès */
+  --green-200: #b9dfb0;
+  --white:     #ffffff;
+
+  /* Espacements */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+
+  /* Typographie fluide : clamp(min, préféré, max) */
+  --font-size-200: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+  --font-size-300: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --font-size-400: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+  --font-size-500: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem);
+  --font-size-700: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+
+  /* Polices (2 maximum) */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans:  "Inter", system-ui, sans-serif;
+
+  /* Formes et mouvements */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+  --shadow-md: 0 0.5rem 1.5rem rgb(43 27 16 / 0.12);
+  --duration-fast: 150ms;
+  --shadow-lg: 0 1rem 2.5rem rgb(43 27 16 / 0.18);
+  --duration-base: 250ms;
+}

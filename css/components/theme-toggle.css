@@ -1,0 +1,23 @@
+/* .theme-toggle — bouton clair/sombre (créé par js/modules/theme.js)
+   Sans JS il n'existe pas : le site suit alors le thème du système. */
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+
+  & svg {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    transition: rotate var(--duration-base) ease-out;
+  }
+
+  /* Micro-interaction : l'icône tourne au survol */
+  &:hover svg { rotate: 25deg; }
+  &[aria-pressed="true"] svg { rotate: -20deg; }
+}

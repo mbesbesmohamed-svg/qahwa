@@ -1,0 +1,33 @@
+/* Mise en page générale : le pied de page reste en bas même sur une page courte */
+body {
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }
+main:focus { outline: none; }   /* main reçoit le focus du lien d'évitement */
+
+/* En-tête des pages intérieures */
+.page-head {
+  padding-block: var(--space-5) var(--space-4);
+  background: var(--color-surface-alt);
+}
+
+.page-intro {
+  margin-block-start: var(--space-3);
+  max-inline-size: 55ch;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-300);
+}
+
+main > .container { padding-block: var(--space-5) var(--space-6); }
+
+/* Grille de deux colonnes : formulaire + colonne latérale */
+.layout-aside {
+  display: grid;
+  gap: var(--space-5);
+  align-items: start;
+
+  @media (width >= 75rem) { grid-template-columns: 2fr 1fr; }
+}
+
+.stack { display: grid; gap: var(--space-4); }

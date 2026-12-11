@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — Qahwa</title>
+  <meta name="description" content="Le menu de Qahwa : café turc, capucin, thé à la menthe, jus frais, bambalouni, makroudh et brik.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>
+        </svg>
+        Qahwa
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="menu.html" aria-current="page">Menu</a></li>
+          <li><a class="nav__link" href="evenements.html">Événements</a></li>
+          <li><a class="nav__link" href="reservation.html">Réserver</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions"></div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="page-head">
+      <div class="container">
+        <h1>Notre menu</h1>
+        <p class="page-intro">Cafés, thés, jus frais et douceurs tunisiennes, préparés chaque jour. Prix en dinars, service compris.</p>
+      </div>
+    </div>
+    <div class="container" data-menu>
+      <ul class="filter-bar" data-menu-filters aria-label="Filtrer par catégorie" hidden></ul>
+      <p class="filter-bar__count" data-menu-count>12 plats à la carte</p>
+      <ul class="card-grid" data-menu-grid>
+        <li>
+          <article class="card" data-categorie="boissons-chaudes">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/cafe-turc-400.avif 400w, assets/images/menu/cafe-turc-800.avif 800w, assets/images/menu/cafe-turc-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/cafe-turc-400.webp 400w, assets/images/menu/cafe-turc-800.webp 800w, assets/images/menu/cafe-turc-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/cafe-turc-800.jpg" srcset="assets/images/menu/cafe-turc-400.jpg 400w, assets/images/menu/cafe-turc-800.jpg 800w, assets/images/menu/cafe-turc-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=cafe-turc">Café turc</a></h2>
+                <p class="card__price">3,500 DT</p>
+              </div>
+              <p class="card__text">Café moulu très fin, préparé au zezwa, servi avec un verre d&#x27;eau.</p>
+              <p class="visually-hidden">Catégorie : Boissons chaudes</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="boissons-chaudes">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/capucin-400.avif 400w, assets/images/menu/capucin-800.avif 800w, assets/images/menu/capucin-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/capucin-400.webp 400w, assets/images/menu/capucin-800.webp 800w, assets/images/menu/capucin-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/capucin-800.jpg" srcset="assets/images/menu/capucin-400.jpg 400w, assets/images/menu/capucin-800.jpg 800w, assets/images/menu/capucin-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=capucin">Capucin</a></h2>
+                <p class="card__price">2,800 DT</p>
+              </div>
+              <p class="card__text">Petit café serré coupé d&#x27;un nuage de lait mousseux.</p>
+              <p class="visually-hidden">Catégorie : Boissons chaudes</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="boissons-chaudes">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/the-menthe-400.avif 400w, assets/images/menu/the-menthe-800.avif 800w, assets/images/menu/the-menthe-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/the-menthe-400.webp 400w, assets/images/menu/the-menthe-800.webp 800w, assets/images/menu/the-menthe-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/the-menthe-800.jpg" srcset="assets/images/menu/the-menthe-400.jpg 400w, assets/images/menu/the-menthe-800.jpg 800w, assets/images/menu/the-menthe-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=the-menthe-pignons">Thé à la menthe et pignons</a></h2>
+                <p class="card__price">4,000 DT</p>
+              </div>
+              <p class="card__text">Thé vert infusé à la menthe fraîche, servi avec des pignons grillés.</p>
+              <p class="visually-hidden">Catégorie : Boissons chaudes</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--vegan">Vegan</span></li></ul>
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="boissons-chaudes">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/the-amandes-400.avif 400w, assets/images/menu/the-amandes-800.avif 800w, assets/images/menu/the-amandes-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/the-amandes-400.webp 400w, assets/images/menu/the-amandes-800.webp 800w, assets/images/menu/the-amandes-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/the-amandes-800.jpg" srcset="assets/images/menu/the-amandes-400.jpg 400w, assets/images/menu/the-amandes-800.jpg 800w, assets/images/menu/the-amandes-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=the-amandes">Thé aux amandes</a></h2>
+                <p class="card__price">4,500 DT</p>
+              </div>
+              <p class="card__text">Thé rouge sucré, garni d&#x27;amandes effilées grillées.</p>
+              <p class="visually-hidden">Catégorie : Boissons chaudes</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--vegan">Vegan</span></li><li><span class="badge badge--nouveau">Nouveau</span></li></ul>
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="boissons-fraiches">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/citronnade-400.avif 400w, assets/images/menu/citronnade-800.avif 800w, assets/images/menu/citronnade-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/citronnade-400.webp 400w, assets/images/menu/citronnade-800.webp 800w, assets/images/menu/citronnade-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/citronnade-800.jpg" srcset="assets/images/menu/citronnade-400.jpg 400w, assets/images/menu/citronnade-800.jpg 800w, assets/images/menu/citronnade-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=citronnade">Citronnade maison</a></h2>
+                <p class="card__price">4,500 DT</p>
+              </div>
+              <p class="card__text">Citrons pressés, zeste, sucre de canne et feuilles de menthe.</p>
+              <p class="visually-hidden">Catégorie : Boissons fraîches</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--vegan">Vegan</span></li><li><span class="badge badge--nouveau">Nouveau</span></li></ul>
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="boissons-fraiches">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/jus-orange-400.avif 400w, assets/images/menu/jus-orange-800.avif 800w, assets/images/menu/jus-orange-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/jus-orange-400.webp 400w, assets/images/menu/jus-orange-800.webp 800w, assets/images/menu/jus-orange-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/jus-orange-800.jpg" srcset="assets/images/menu/jus-orange-400.jpg 400w, assets/images/menu/jus-orange-800.jpg 800w, assets/images/menu/jus-orange-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=jus-orange-maltaise">Jus d&#x27;orange maltaise</a></h2>
+                <p class="card__price">5,000 DT</p>
+              </div>
+              <p class="card__text">Oranges maltaises du Cap Bon pressées à la minute.</p>
+              <p class="visually-hidden">Catégorie : Boissons fraîches</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--vegan">Vegan</span></li></ul>
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="douceurs">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/bambalouni-400.avif 400w, assets/images/menu/bambalouni-800.avif 800w, assets/images/menu/bambalouni-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/bambalouni-400.webp 400w, assets/images/menu/bambalouni-800.webp 800w, assets/images/menu/bambalouni-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/bambalouni-800.jpg" srcset="assets/images/menu/bambalouni-400.jpg 400w, assets/images/menu/bambalouni-800.jpg 800w, assets/images/menu/bambalouni-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=bambalouni">Bambalouni</a></h2>
+                <p class="card__price">2,000 DT</p>
+              </div>
+              <p class="card__text">Beignet tunisien croustillant saupoudré de sucre.</p>
+              <p class="visually-hidden">Catégorie : Douceurs</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="douceurs">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/makroudh-400.avif 400w, assets/images/menu/makroudh-800.avif 800w, assets/images/menu/makroudh-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/makroudh-400.webp 400w, assets/images/menu/makroudh-800.webp 800w, assets/images/menu/makroudh-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/makroudh-800.jpg" srcset="assets/images/menu/makroudh-400.jpg 400w, assets/images/menu/makroudh-800.jpg 800w, assets/images/menu/makroudh-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=makroudh">Makroudh aux dattes</a></h2>
+                <p class="card__price">3,000 DT</p>
+              </div>
+              <p class="card__text">Losange de semoule fourré à la pâte de dattes, trempé au miel.</p>
+              <p class="visually-hidden">Catégorie : Douceurs</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="douceurs">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/kaak-warka-400.avif 400w, assets/images/menu/kaak-warka-800.avif 800w, assets/images/menu/kaak-warka-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/kaak-warka-400.webp 400w, assets/images/menu/kaak-warka-800.webp 800w, assets/images/menu/kaak-warka-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/kaak-warka-800.jpg" srcset="assets/images/menu/kaak-warka-400.jpg 400w, assets/images/menu/kaak-warka-800.jpg 800w, assets/images/menu/kaak-warka-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=kaak-warka">Kaak warka</a></h2>
+                <p class="card__price">3,500 DT</p>
+              </div>
+              <p class="card__text">Anneau de pâte fine fourré à la pâte d&#x27;amande et à l&#x27;eau de rose.</p>
+              <p class="visually-hidden">Catégorie : Douceurs</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="sale">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/brik-400.avif 400w, assets/images/menu/brik-800.avif 800w, assets/images/menu/brik-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/brik-400.webp 400w, assets/images/menu/brik-800.webp 800w, assets/images/menu/brik-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/brik-800.jpg" srcset="assets/images/menu/brik-400.jpg 400w, assets/images/menu/brik-800.jpg 800w, assets/images/menu/brik-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=brik-oeuf">Brik à l&#x27;œuf</a></h2>
+                <p class="card__price">6,500 DT</p>
+              </div>
+              <p class="card__text">Feuille de malsouka croustillante, œuf coulant, thon, persil et câpres.</p>
+              <p class="visually-hidden">Catégorie : Salé</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="sale">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/fricasse-400.avif 400w, assets/images/menu/fricasse-800.avif 800w, assets/images/menu/fricasse-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/fricasse-400.webp 400w, assets/images/menu/fricasse-800.webp 800w, assets/images/menu/fricasse-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/fricasse-800.jpg" srcset="assets/images/menu/fricasse-400.jpg 400w, assets/images/menu/fricasse-800.jpg 800w, assets/images/menu/fricasse-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=fricasse">Fricassé au thon</a></h2>
+                <p class="card__price">4,000 DT</p>
+              </div>
+              <p class="card__text">Petit pain frit garni de thon, harissa, œuf dur, olives et pomme de terre.</p>
+              <p class="visually-hidden">Catégorie : Salé</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--nouveau">Nouveau</span></li></ul>
+            </div>
+          </article>
+        </li><li>
+          <article class="card" data-categorie="sale">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/tartine-zaatar-400.avif 400w, assets/images/menu/tartine-zaatar-800.avif 800w, assets/images/menu/tartine-zaatar-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/tartine-zaatar-400.webp 400w, assets/images/menu/tartine-zaatar-800.webp 800w, assets/images/menu/tartine-zaatar-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/tartine-zaatar-800.jpg" srcset="assets/images/menu/tartine-zaatar-400.jpg 400w, assets/images/menu/tartine-zaatar-800.jpg 800w, assets/images/menu/tartine-zaatar-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h2 class="card__title"><a href="plat.html?id=tartine-zaatar">Tartine zaatar et huile d&#x27;olive</a></h2>
+                <p class="card__price">3,500 DT</p>
+              </div>
+              <p class="card__text">Pain tabouna grillé, huile d&#x27;olive de Sfax et zaatar.</p>
+              <p class="visually-hidden">Catégorie : Salé</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--vegan">Vegan</span></li></ul>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="pied-adresse">
+          <h2 class="site-footer__title" id="pied-adresse">Qahwa</h2>
+          <address>
+            12, rue des Libraires<br>
+            Médina, 1008 Tunis<br>
+            <a href="tel:+21671000000">+216 71 000 000</a><br>
+            <a href="mailto:bonjour@qahwa.example">bonjour@qahwa.example</a>
+          </address>
+        </section>
+        <section aria-labelledby="pied-horaires">
+          <h2 class="site-footer__title" id="pied-horaires">Horaires</h2>
+          <dl class="site-footer__hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+        </section>
+        <nav aria-labelledby="pied-liens">
+          <h2 class="site-footer__title" id="pied-liens">Liens</h2>
+          <ul class="site-footer__list">
+            <li><a href="menu.html">Le menu</a></li>
+            <li><a href="evenements.html">Le programme des événements</a></li>
+            <li><a href="reservation.html">Réserver une table</a></li>
+            <li><a href="a-propos.html#acces">Plan d'accès</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__bottom">© <span data-year>2026</span> Qahwa — café-librairie fictif, projet étudiant. Adresse, téléphone et personnes sont inventés.</p>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="annonces"></div>
+</body>
+</html>

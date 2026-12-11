@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réserver une table — Qahwa</title>
+  <meta name="description" content="Réservez une table ou une place à un événement à Qahwa, café-librairie de la médina de Tunis.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>
+        </svg>
+        Qahwa
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="evenements.html">Événements</a></li>
+          <li><a class="nav__link" href="reservation.html" aria-current="page">Réserver</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions"></div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="page-head">
+      <div class="container">
+        <h1>Réserver une table</h1>
+        <p class="page-intro">Choisissez votre jour et votre heure : nous vous confirmons la réservation par e-mail.</p>
+      </div>
+    </div>
+    <div class="container layout-aside">
+      <div class="stack">
+        <div class="notice notice--info" data-event-notice hidden tabindex="-1"></div>
+        <div class="notice" data-form-success role="status" hidden tabindex="-1"></div>
+
+        <form class="form" action="reservation.html" method="get" data-booking-form aria-labelledby="form-titre">
+          <h2 class="form__full" id="form-titre">Votre demande</h2>
+          <p class="form__required-note">Les champs marqués d'une étoile (<abbr title="obligatoire">*</abbr>) sont obligatoires.</p>
+          <div class="form__summary" data-form-summary hidden tabindex="-1" role="alert"></div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="nom">Nom complet <abbr title="obligatoire">*</abbr></label>
+            <input class="form-field__input" id="nom" name="nom" type="text" autocomplete="name" required minlength="2" aria-describedby="nom-erreur">
+            <p class="form-field__error" id="nom-erreur"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="email">E-mail <abbr title="obligatoire">*</abbr></label>
+            <input class="form-field__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-aide email-erreur">
+            <p class="form-field__hint" id="email-aide">Pour recevoir la confirmation.</p>
+            <p class="form-field__error" id="email-erreur"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="telephone">Téléphone</label>
+            <input class="form-field__input" id="telephone" name="telephone" type="tel" autocomplete="tel" placeholder="+216 22 145 870" pattern="\+216\s?[0-9]{2}\s?[0-9]{3}\s?[0-9]{3}" aria-describedby="telephone-aide telephone-erreur">
+            <p class="form-field__hint" id="telephone-aide">Facultatif. Format : +216 XX XXX XXX.</p>
+            <p class="form-field__error" id="telephone-erreur"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="personnes">Nombre de personnes <abbr title="obligatoire">*</abbr></label>
+            <input class="form-field__input" id="personnes" name="personnes" type="number" min="1" max="8" step="1" value="2" required aria-describedby="personnes-aide personnes-erreur">
+            <p class="form-field__hint" id="personnes-aide">De 1 à 8 personnes. Au-delà, appelez-nous.</p>
+            <p class="form-field__error" id="personnes-erreur"></p>
+          </div>
+
+          <fieldset class="form-field form__full" id="motif" aria-describedby="motif-erreur">
+            <legend class="form-field__label">Motif de la venue <abbr title="obligatoire">*</abbr></legend>
+            <div class="choice-list">
+              <label class="choice"><input type="radio" name="motif" id="motif-cafe" value="Café" required> Café</label>
+              <label class="choice"><input type="radio" name="motif" id="motif-travail" value="Travail"> Travail</label>
+              <label class="choice"><input type="radio" name="motif" id="motif-evenement" value="Événement"> Événement</label>
+            </div>
+            <p class="form-field__error" id="motif-erreur"></p>
+          </fieldset>
+
+          <div class="form-field form__full" data-event-field hidden>
+            <label class="form-field__label" for="evenement">Événement <abbr title="obligatoire">*</abbr></label>
+            <select class="form-field__input" id="evenement" name="evenement" aria-describedby="evenement-erreur">
+              <option value="">Choisir un événement</option>
+            </select>
+            <p class="form-field__error" id="evenement-erreur"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="date">Date <abbr title="obligatoire">*</abbr></label>
+            <input class="form-field__input" id="date" name="date" type="date" min="2026-12-14" max="2027-01-31" required aria-describedby="date-aide date-erreur">
+            <p class="form-field__hint" id="date-aide">Réservations en ligne du 14 décembre 2026 au 31 janvier 2027.</p>
+            <p class="form-field__error" id="date-erreur"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="heure">Heure <abbr title="obligatoire">*</abbr></label>
+            <select class="form-field__input" id="heure" name="heure" required aria-describedby="heure-aide heure-erreur">
+              <option value="">Choisir une heure</option>
+              <option value="08:00">8 h</option>
+              <option value="08:30">8 h 30</option>
+              <option value="09:00">9 h</option>
+              <option value="09:30">9 h 30</option>
+              <option value="10:00">10 h</option>
+              <option value="10:30">10 h 30</option>
+              <option value="11:00">11 h</option>
+              <option value="11:30">11 h 30</option>
+              <option value="12:00">12 h</option>
+              <option value="12:30">12 h 30</option>
+              <option value="13:00">13 h</option>
+              <option value="13:30">13 h 30</option>
+              <option value="14:00">14 h</option>
+              <option value="14:30">14 h 30</option>
+              <option value="15:00">15 h</option>
+              <option value="15:30">15 h 30</option>
+              <option value="16:00">16 h</option>
+              <option value="16:30">16 h 30</option>
+              <option value="17:00">17 h</option>
+              <option value="17:30">17 h 30</option>
+              <option value="18:00">18 h</option>
+              <option value="18:30">18 h 30</option>
+              <option value="19:00">19 h</option>
+              <option value="19:30">19 h 30</option>
+              <option value="20:00">20 h</option>
+              <option value="20:30">20 h 30</option>
+              <option value="21:00">21 h</option>
+            </select>
+            <p class="form-field__hint" id="heure-aide">Par tranches de 30 min. Le dimanche : de 10 h à 19 h.</p>
+            <p class="form-field__error" id="heure-erreur"></p>
+          </div>
+
+          <div class="form-field form__full">
+            <label class="form-field__label" for="message">Message</label>
+            <textarea class="form-field__input" id="message" name="message" rows="4" maxlength="300" aria-describedby="message-compteur message-erreur"></textarea>
+            <p class="form-field__hint" id="message-compteur">300 caractères maximum.</p>
+            <p class="form-field__error" id="message-erreur"></p>
+          </div>
+
+          <div class="form-field form__full">
+            <label class="choice"><input type="checkbox" id="accord" name="accord" required aria-describedby="accord-erreur">
+              <span>J'accepte que Qahwa utilise ces informations pour traiter ma demande. <abbr title="obligatoire">*</abbr></span></label>
+            <p class="form-field__error" id="accord-erreur"></p>
+          </div>
+
+          <div class="form__actions">
+            <button class="button button--primary" type="submit">Envoyer la demande</button>
+            <button class="button button--ghost" type="reset">Effacer</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="stack" aria-label="Informations complémentaires">
+        <section class="info-card" aria-labelledby="ma-resa-titre">
+          <h2 class="section__title" id="ma-resa-titre">Ma réservation</h2>
+          <p class="text-muted">Retrouvez une demande avec sa référence et votre e-mail.</p>
+          <form class="stack" action="reservation.html" method="get" data-lookup-form>
+            <div class="form-field">
+              <label class="form-field__label" for="ref">Référence</label>
+              <input class="form-field__input" id="ref" name="ref" type="text" required placeholder="QHW-20261201" autocomplete="off" aria-describedby="ref-aide">
+              <p class="form-field__hint" id="ref-aide">Exemple de démonstration : QHW-20261201 avec mariem.ayadi@exemple.tn</p>
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="ref-email">E-mail</label>
+              <input class="form-field__input" id="ref-email" name="ref-email" type="email" required autocomplete="email">
+            </div>
+            <p><button class="button button--ghost" type="submit">Rechercher</button></p>
+          </form>
+          <div data-lookup-result hidden tabindex="-1"></div>
+        </section>
+
+        <section class="info-card" aria-labelledby="pratique-titre">
+          <h2 class="section__title" id="pratique-titre">Bon à savoir</h2>
+          <dl class="hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+          <p>12 tables de 4 places. Les soirs d'événement, la salle de l'étage est réservée aux participants.</p>
+          <p>Groupe de plus de 8 personnes ? Appelez le <a href="tel:+21671000000">+216 71 000 000</a>.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="pied-adresse">
+          <h2 class="site-footer__title" id="pied-adresse">Qahwa</h2>
+          <address>
+            12, rue des Libraires<br>
+            Médina, 1008 Tunis<br>
+            <a href="tel:+21671000000">+216 71 000 000</a><br>
+            <a href="mailto:bonjour@qahwa.example">bonjour@qahwa.example</a>
+          </address>
+        </section>
+        <section aria-labelledby="pied-horaires">
+          <h2 class="site-footer__title" id="pied-horaires">Horaires</h2>
+          <dl class="site-footer__hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+        </section>
+        <nav aria-labelledby="pied-liens">
+          <h2 class="site-footer__title" id="pied-liens">Liens</h2>
+          <ul class="site-footer__list">
+            <li><a href="menu.html">Le menu</a></li>
+            <li><a href="evenements.html">Le programme des événements</a></li>
+            <li><a href="reservation.html">Réserver une table</a></li>
+            <li><a href="a-propos.html#acces">Plan d'accès</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__bottom">© <span data-year>2026</span> Qahwa — café-librairie fictif, projet étudiant. Adresse, téléphone et personnes sont inventés.</p>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="annonces"></div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos — Qahwa</title>
+  <meta name="description" content="L'histoire de Qahwa, son équipe, ses valeurs et son accès dans la médina de Tunis.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>
+        </svg>
+        Qahwa
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="evenements.html">Événements</a></li>
+          <li><a class="nav__link" href="reservation.html">Réserver</a></li>
+          <li><a class="nav__link" href="a-propos.html" aria-current="page">À propos</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions"></div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="page-head">
+      <div class="container">
+        <h1>À propos</h1>
+        <p class="page-intro">Notre histoire, notre équipe et comment venir jusqu'à nous.</p>
+      </div>
+    </div>
+    <section class="section" aria-labelledby="histoire-titre">
+      <div class="container split">
+        <div>
+          <h2 class="section__title" id="histoire-titre">Notre histoire</h2>
+          <p class="mt-4">En 2019, Sami, libraire depuis quinze ans, rachète une ancienne échoppe de tisserand dans la médina.
+            Il garde les voûtes, les carreaux anciens et la porte bleue, installe des étagères du sol au plafond… et une machine à café.</p>
+          <p>Qahwa est né : un endroit où l'on vient pour un café et où l'on repart avec un livre.</p>
+        </div>
+        <picture>
+          <source type="image/avif" srcset="assets/images/lieu-librairie-400.avif 400w, assets/images/lieu-librairie-800.avif 800w, assets/images/lieu-librairie-1200.avif 1200w" sizes="(width >= 48rem) 26rem, 92vw">
+          <source type="image/webp" srcset="assets/images/lieu-librairie-400.webp 400w, assets/images/lieu-librairie-800.webp 800w, assets/images/lieu-librairie-1200.webp 1200w" sizes="(width >= 48rem) 26rem, 92vw">
+          <img class="split__art" src="assets/images/lieu-librairie-800.jpg" srcset="assets/images/lieu-librairie-400.jpg 400w, assets/images/lieu-librairie-800.jpg 800w, assets/images/lieu-librairie-1200.jpg 1200w" sizes="(width >= 48rem) 26rem, 92vw" alt="Illustration de l&#x27;intérieur de Qahwa : voûte, étagères de livres et porte bleue." width="800" height="600" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="equipe-titre">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="equipe-titre">L'équipe</h2>
+        </div>
+        <ul class="team-grid" data-team>
+        <li>
+          <article class="team-card">
+            <span class="team-card__avatar" aria-hidden="true">ST</span>
+            <h3 class="team-card__name">Sami Trabelsi</h3>
+            <p class="team-card__role">Fondateur et barista</p>
+            <p class="team-card__bio">Ancien libraire, il a ouvert Qahwa en 2019 pour réunir ses deux passions : le café et les livres.</p>
+          </article>
+        </li><li>
+          <article class="team-card">
+            <span class="team-card__avatar" aria-hidden="true">IG</span>
+            <h3 class="team-card__name">Ines Gharbi</h3>
+            <p class="team-card__role">Responsable de la librairie</p>
+            <p class="team-card__bio">Elle choisit chaque mois les nouveautés et anime le club de lecture.</p>
+          </article>
+        </li><li>
+          <article class="team-card">
+            <span class="team-card__avatar" aria-hidden="true">YM</span>
+            <h3 class="team-card__name">Youssef Mejri</h3>
+            <p class="team-card__role">Pâtissier</p>
+            <p class="team-card__bio">Bambalouni, makroudh, kaak warka : toutes les douceurs sont faites maison chaque matin.</p>
+          </article>
+        </li><li>
+          <article class="team-card">
+            <span class="team-card__avatar" aria-hidden="true">AJ</span>
+            <h3 class="team-card__name">Amel Jaziri</h3>
+            <p class="team-card__role">Chargée des événements</p>
+            <p class="team-card__bio">Elle organise les lectures, les ateliers et les rencontres d&#x27;auteurs.</p>
+          </article>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="valeurs-titre">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="valeurs-titre">Nos valeurs</h2>
+        </div>
+        <ul class="info-grid">
+          <li class="info-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg>Produits locaux</h3><p>Café torréfié à Tunis, oranges du Cap Bon, huile d'olive de Sfax, dattes deglet nour.</p></li>
+          <li class="info-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2Z"/><path d="M20 19v3H6a2 2 0 0 1 0-4"/></svg>Culture accessible</h3><p>Lectures et rencontres gratuites, livres à lire sur place sans obligation d'achat.</p></li>
+          <li class="info-card"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V5a7 7 0 0 1 14 0v16"/><path d="M3 21h18M15 13h.01"/></svg>Un lieu ouvert à tous</h3><p>Calme, accueillant, accessible de plain-pied au rez-de-chaussée.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="acces" aria-labelledby="acces-titre">
+      <div class="container split">
+        <div>
+          <h2 class="section__title" id="acces-titre">Accès</h2>
+          <address class="mt-4">12, rue des Libraires, Médina, 1008 Tunis</address>
+          <ul class="feature-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span>À 3 minutes à pied de la mosquée Zitouna.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M8 20l-2 2M16 20l2 2M8.5 13.5h.01M15.5 13.5h.01"/></svg><span>Métro léger « Place Barcelone », puis 10 minutes à pied.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lundi – samedi 8 h – 22 h ; dimanche 10 h – 20 h.</span></li>
+          </ul>
+        </div>
+        <picture>
+          <source type="image/avif" srcset="assets/images/plan-acces-400.avif 400w, assets/images/plan-acces-800.avif 800w, assets/images/plan-acces-1200.avif 1200w" sizes="(width >= 48rem) 36rem, 92vw">
+          <source type="image/webp" srcset="assets/images/plan-acces-400.webp 400w, assets/images/plan-acces-800.webp 800w, assets/images/plan-acces-1200.webp 1200w" sizes="(width >= 48rem) 36rem, 92vw">
+          <img class="map" src="assets/images/plan-acces-800.jpg" srcset="assets/images/plan-acces-400.jpg 400w, assets/images/plan-acces-800.jpg 800w, assets/images/plan-acces-1200.jpg 1200w" sizes="(width >= 48rem) 36rem, 92vw" alt="Plan du quartier : Qahwa se trouve rue des Libraires, à 3 minutes à pied de la mosquée Zitouna ; la station Place Barcelone est à 10 minutes." width="800" height="500" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="pied-adresse">
+          <h2 class="site-footer__title" id="pied-adresse">Qahwa</h2>
+          <address>
+            12, rue des Libraires<br>
+            Médina, 1008 Tunis<br>
+            <a href="tel:+21671000000">+216 71 000 000</a><br>
+            <a href="mailto:bonjour@qahwa.example">bonjour@qahwa.example</a>
+          </address>
+        </section>
+        <section aria-labelledby="pied-horaires">
+          <h2 class="site-footer__title" id="pied-horaires">Horaires</h2>
+          <dl class="site-footer__hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+        </section>
+        <nav aria-labelledby="pied-liens">
+          <h2 class="site-footer__title" id="pied-liens">Liens</h2>
+          <ul class="site-footer__list">
+            <li><a href="menu.html">Le menu</a></li>
+            <li><a href="evenements.html">Le programme des événements</a></li>
+            <li><a href="reservation.html">Réserver une table</a></li>
+            <li><a href="a-propos.html#acces">Plan d'accès</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__bottom">© <span data-year>2026</span> Qahwa — café-librairie fictif, projet étudiant. Adresse, téléphone et personnes sont inventés.</p>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="annonces"></div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+/* .dish — page de détail d'un plat */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block-end: var(--space-4);
+  padding: 0;
+  list-style: none;
+  font-size: var(--font-size-200);
+
+  & a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 1.5rem;          /* cible ≥ 24 px (WCAG 2.5.8) */
+  }
+
+  & li + li::before {
+    content: "/";
+    margin-inline-end: var(--space-2);
+    color: var(--color-text-muted);
+  }
+}
+
+.dish {
+  display: grid;
+  gap: var(--space-5);
+
+  @media (width >= 48rem) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.dish__media {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+}
+
+.dish__body {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.dish__category {
+  & a { display: inline-flex; align-items: center; min-block-size: 1.5rem; }
+
+  color: var(--color-accent);
+  font-size: var(--font-size-200);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.dish__price {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-500);
+  font-weight: 700;
+  color: var(--color-primary-hover);
+}
+
+.dish__allergens {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  font-size: var(--font-size-200);
+}

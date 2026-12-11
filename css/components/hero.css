@@ -1,0 +1,55 @@
+/* .hero — bannière d'accueil */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-6);
+  background:
+    radial-gradient(circle at 85% 20%, rgb(255 255 255 / 0.08), transparent 40%),
+    linear-gradient(135deg, var(--color-hero-from), var(--color-hero-to));
+  color: var(--color-on-hero);
+
+  /* Sur le fond toujours sombre du hero, le bouton principal reste clair */
+  & .button--primary {
+    background: var(--color-hero-button);
+    color: var(--color-on-hero-button);
+    &:hover { background: var(--color-hero-button-hover); }
+  }
+}
+
+.hero__inner {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+
+  @media (width >= 48rem) { grid-template-columns: 1.2fr 1fr; }
+}
+
+.hero__eyebrow {
+  color: var(--color-hero-accent);
+  font-size: var(--font-size-200);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero__title { margin-block: var(--space-2) var(--space-3); }
+
+.hero__text { max-inline-size: 40ch; opacity: 0.9; }
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-block-start: var(--space-4);
+}
+
+.hero__art {
+  justify-self: center;
+  inline-size: min(60%, 18rem);
+  color: var(--color-hero-accent);
+  animation: hero-float 6s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+  50% { translate: 0 -10px; }
+}

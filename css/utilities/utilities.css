@@ -1,0 +1,26 @@
+/* Masqué à l'écran mais lu par les lecteurs d'écran */
+.visually-hidden {
+  position: absolute !important;
+  inline-size: 1px; block-size: 1px;
+  overflow: hidden; clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Lien d'évitement : invisible jusqu'au premier Tab */
+.skip-link {
+  position: absolute;
+  inset-block-start: var(--space-2);
+  inset-inline-start: var(--space-2);
+  z-index: 100;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-radius: var(--radius-sm);
+  translate: 0 -200%;
+  &:focus { translate: 0 0; }
+}
+
+/* Petits utilitaires */
+.mt-4 { margin-block-start: var(--space-4); }
+.text-muted { color: var(--color-text-muted); }
+[hidden] { display: none !important; }

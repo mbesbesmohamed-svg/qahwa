@@ -1,0 +1,43 @@
+/* Styles des éléments HTML (aucune classe ici), via les tokens SÉMANTIQUES. */
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-300);
+  transition: background-color var(--duration-base), color var(--duration-base);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+h1 { font-size: var(--font-size-700); }
+h2 { font-size: var(--font-size-500); }
+
+a {
+  color: var(--color-link);
+  text-underline-offset: 0.2em;
+  &:hover { text-decoration-thickness: 2px; }
+}
+
+/* Focus clavier toujours visible (WCAG 2.4.7) */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+/* Respect des utilisateurs sensibles aux animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+h3 { font-size: var(--font-size-400); }
+
+/* L'en-tête collant ne doit pas masquer l'élément ciblé par une ancre ou le focus (WCAG 2.4.11) */
+html { scroll-padding-block-start: 7rem; }
+@media (width >= 48rem) { html { scroll-padding-block-start: 5.5rem; } }

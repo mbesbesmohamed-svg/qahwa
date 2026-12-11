@@ -1,0 +1,4 @@
+/* Ordre des couches, déclaré UNE fois : une couche plus loin dans la liste gagne toujours,
+   quelle que soit la spécificité. Fichier séparé importé en premier dans main.css
+   (le validateur W3C refuse un @layer placé avant des @import dans le même fichier). */
+@layer reset, tokens, base, layout, components, utilities;

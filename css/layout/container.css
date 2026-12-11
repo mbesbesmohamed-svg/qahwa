@@ -1,0 +1,5 @@
+/* Conteneur centré, largeur fluide : min(100% - marges, largeur max) */
+.container {
+  inline-size: min(100% - 2 * var(--space-4), 72rem);
+  margin-inline: auto;
+}

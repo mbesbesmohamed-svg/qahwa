@@ -1,0 +1,133 @@
+/* ============================================================
+   COMPOSANT D'EXEMPLE — .site-header + .nav
+   Sert de modèle pour écrire les autres composants :
+   - un bloc BEM par fichier ;
+   - uniquement des tokens SÉMANTIQUES ;
+   - mobile-first : la règle de base = mobile, puis @media vers le haut.
+
+   ⚠️ PIÈGE DU NESTING NATIF : « &__inner » ne marche QU'EN SASS.
+   En CSS natif, & n'est pas une chaîne de caractères qu'on peut coller.
+   Donc : les éléments BEM (.bloc__element) s'écrivent en règles séparées,
+   et le nesting sert aux états (&:hover), aux attributs (&[aria-current]),
+   aux modificateurs composés (&.bloc--variante), aux enfants (& svg) et aux @media.
+   ============================================================ */
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;               /* mobile : la nav passe sous le logo */
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding-block: var(--space-3);
+}
+
+.site-header__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-serif);
+  font-size: var(--font-size-500);
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+
+  & svg {
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+    color: var(--color-primary);
+  }
+}
+
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  padding: 0;
+  list-style: none;
+}
+
+.nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;        /* cible tactile confortable (WCAG 2.5.8) */
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  font-size: var(--font-size-200);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--duration-fast), color var(--duration-fast);
+
+  /* Micro-interaction : pastille au survol */
+  &:hover { background: var(--color-surface-alt); }
+
+  /* Page courante : indiquée autrement que par la couleur seule (fond plein) */
+  &[aria-current="page"] {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+}
+
+/* Zone droite de l'en-tête : bouton thème + bouton menu (ajoutés par JS) */
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-inline-start: auto;
+}
+
+/* Bouton du menu mobile : créé par nav.js, donc absent sans JS
+   (sans JS, la liste des liens reste simplement visible). */
+.nav__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  cursor: pointer;
+
+  & svg { inline-size: 1.25rem; block-size: 1.25rem; }
+
+  @media (width >= 48rem) { display: none; }
+}
+
+/* Avec JS, sur mobile : la nav prend toute la largeur sous le logo et se replie */
+.nav.nav--js {
+  @media (width < 48rem) {
+    order: 3;
+    flex-basis: 100%;
+
+    & .nav__list {
+      display: none;
+      flex-direction: column;
+      padding-block: var(--space-2);
+    }
+    &.nav--open .nav__list {
+      display: flex;
+      animation: nav-open var(--duration-base) ease-out;
+    }
+  }
+}
+
+@keyframes nav-open {
+  from { opacity: 0; translate: 0 -0.5rem; }
+}
+
+/* Grand écran : la navigation se place à droite, avant le bouton thème */
+@media (width >= 48rem) {
+  .nav { margin-inline-start: auto; }
+  .site-header__actions { margin-inline-start: 0; }
+}

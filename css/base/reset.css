@@ -1,0 +1,9 @@
+/* Reset minimal : savoir expliquer chaque ligne ! */
+*, *::before, *::after { box-sizing: border-box; }  /* padding inclus dans la largeur */
+* { margin: 0; }                                     /* on gère les marges nous-mêmes */
+html { -webkit-text-size-adjust: none; text-size-adjust: none; }
+body { min-block-size: 100dvh; line-height: 1.6; }
+img, picture, svg, video { display: block; max-inline-size: 100%; }
+img { block-size: auto; }                            /* garde les proportions malgré width/height */
+input, button, textarea, select { font: inherit; }   /* les champs héritent de la police */
+p, h1, h2, h3 { overflow-wrap: break-word; }

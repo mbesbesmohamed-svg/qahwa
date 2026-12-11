@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Verre de thé rouge aux amandes">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a4b00"/><stop offset="1" stop-color="#5a3a22"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="680" cy="110" r="140" fill="#ffffff" opacity=".08"/>
+  <ellipse cx="400" cy="500" rx="250" ry="34" fill="#000" opacity=".15"/>
+<g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".55"><path d="M350 150c-20 25 20 45 0 70"/><path d="M400 130c-20 25 20 45 0 70"/><path d="M450 150c-20 25 20 45 0 70"/></g>
+  <path d="M300 190h200l-25 300h-150z" fill="#ffffff" opacity=".35"/>
+  <path d="M310 250h180l-20 235h-140z" fill="#7a2e12"/>
+  <path d="M300 190h200l-25 300h-150z" fill="none" stroke="#fff" stroke-width="8" opacity=".8"/><g fill="#f6d28b"><path d="M360 255l30-6-8 14z"/><path d="M410 252l28 2-14 12z"/><path d="M385 268l26-10-4 16z"/></g>
+</svg>

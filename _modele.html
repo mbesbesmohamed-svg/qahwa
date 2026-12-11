@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TODO Titre de la page — Qahwa</title>
+  <meta name="description" content="TODO description de la page (150 caractères max).">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <!-- Modèle à copier : penser à mettre aria-current="page" sur le bon lien -->
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>
+        </svg>
+        Qahwa
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="evenements.html">Événements</a></li>
+          <li><a class="nav__link" href="reservation.html">Réserver</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions"></div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="page-head">
+      <div class="container">
+        <h1>TODO Titre principal (un seul h1 par page)</h1>
+        <p class="page-intro">TODO phrase d'introduction.</p>
+      </div>
+    </div>
+    <div class="container">
+      <!-- TODO contenu -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="pied-adresse">
+          <h2 class="site-footer__title" id="pied-adresse">Qahwa</h2>
+          <address>
+            12, rue des Libraires<br>
+            Médina, 1008 Tunis<br>
+            <a href="tel:+21671000000">+216 71 000 000</a><br>
+            <a href="mailto:bonjour@qahwa.example">bonjour@qahwa.example</a>
+          </address>
+        </section>
+        <section aria-labelledby="pied-horaires">
+          <h2 class="site-footer__title" id="pied-horaires">Horaires</h2>
+          <dl class="site-footer__hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+        </section>
+        <nav aria-labelledby="pied-liens">
+          <h2 class="site-footer__title" id="pied-liens">Liens</h2>
+          <ul class="site-footer__list">
+            <li><a href="menu.html">Le menu</a></li>
+            <li><a href="evenements.html">Le programme des événements</a></li>
+            <li><a href="reservation.html">Réserver une table</a></li>
+            <li><a href="a-propos.html#acces">Plan d'accès</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__bottom">© <span data-year>2026</span> Qahwa — café-librairie fictif, projet étudiant. Adresse, téléphone et personnes sont inventés.</p>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="annonces"></div>
+</body>
+</html>

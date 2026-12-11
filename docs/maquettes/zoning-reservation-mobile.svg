@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 3239" width="390" height="3239" font-family="system-ui, sans-serif">
+<rect width="390" height="3239" fill="#faf6f1"/>
+<text x="8" y="3231" font-size="11" fill="#5a3a22">Zoning reservation — mobile (390 px)</text>
+<rect x="1" y="1" width="388" height="83" fill="#8b5e3c" fill-opacity=".10" stroke="#8b5e3c" stroke-width="2" rx="4"/>
+<rect x="6" y="5" width="264.8" height="20" fill="#8b5e3c" rx="3"/><text x="11" y="20" font-size="13" fill="#fff" font-weight="600">En-tête : logo + navigation + thème</text>
+<rect x="1" y="86" width="388" height="172.640625" fill="#5a3a22" fill-opacity=".10" stroke="#5a3a22" stroke-width="2" rx="4"/>
+<rect x="6" y="90" width="250.24" height="20" fill="#5a3a22" rx="3"/><text x="11" y="105" font-size="13" fill="#fff" font-weight="600">Titre de page (h1) + introduction</text>
+<rect x="25" y="300.640625" width="340" height="1493.3125" fill="#b3261e" fill-opacity=".10" stroke="#b3261e" stroke-width="2" rx="4"/>
+<rect x="30" y="304.640625" width="192.00000000000003" height="20" fill="#b3261e" rx="3"/><text x="35" y="319.640625" font-size="13" fill="#fff" font-weight="600">Formulaire de réservation</text>
+<rect x="25" y="1835.953125" width="340" height="740.59375" fill="#2f6fa3" fill-opacity=".10" stroke="#2f6fa3" stroke-width="2" rx="4"/>
+<rect x="30" y="1839.953125" width="293.92" height="20" fill="#2f6fa3" rx="3"/><text x="35" y="1854.953125" font-size="13" fill="#fff" font-weight="600">Colonne : Ma réservation + Bon à savoir</text>
+<rect x="1" y="2642.546875" width="388" height="595.59375" fill="#8b5e3c" fill-opacity=".10" stroke="#8b5e3c" stroke-width="2" rx="4"/>
+<rect x="6" y="2646.546875" width="293.92" height="20" fill="#8b5e3c" rx="3"/><text x="11" y="2661.546875" font-size="13" fill="#fff" font-weight="600">Pied de page : adresse, horaires, liens</text>
+</svg>

@@ -1,0 +1,6737 @@
+{
+  "tables_total": 12,
+  "personnes_max_par_reservation": 8,
+  "periode": {
+    "debut": "2026-12-14",
+    "fin": "2027-01-31"
+  },
+  "jours": [
+    {
+      "date": "2026-12-14",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 12,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 12,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 9,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 9,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 7,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 7,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 10,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 7,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 7,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 8,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 0,
+          "complet": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 7,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 10,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 11,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 8,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 9,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 9,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 12,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 12,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 4,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 10,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 3,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 11,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 2,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 4,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 3,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 8,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 2,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 0,
+          "complet": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 6,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 6,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 2,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 12,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 3,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "jour": "lundi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 6,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "jour": "mardi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 8,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "jour": "mercredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "jour": "jeudi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 3,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 12,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "jour": "vendredi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 5,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "jour": "samedi",
+      "ouverture": "08:00",
+      "fermeture": "22:00",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "tables_libres": 11,
+          "complet": false
+        },
+        {
+          "heure": "08:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "09:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "09:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "10:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 4,
+          "complet": false
+        },
+        {
+          "heure": "19:30",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "20:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "20:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "21:00",
+          "tables_libres": 8,
+          "complet": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "jour": "dimanche",
+      "ouverture": "10:00",
+      "fermeture": "20:00",
+      "creneaux": [
+        {
+          "heure": "10:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "10:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "11:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "11:30",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "12:00",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "12:30",
+          "tables_libres": 2,
+          "complet": false
+        },
+        {
+          "heure": "13:00",
+          "tables_libres": 5,
+          "complet": false
+        },
+        {
+          "heure": "13:30",
+          "tables_libres": 8,
+          "complet": false
+        },
+        {
+          "heure": "14:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "14:30",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "15:00",
+          "tables_libres": 12,
+          "complet": false
+        },
+        {
+          "heure": "15:30",
+          "tables_libres": 1,
+          "complet": false
+        },
+        {
+          "heure": "16:00",
+          "tables_libres": 10,
+          "complet": false
+        },
+        {
+          "heure": "16:30",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "17:00",
+          "tables_libres": 9,
+          "complet": false
+        },
+        {
+          "heure": "17:30",
+          "tables_libres": 0,
+          "complet": true
+        },
+        {
+          "heure": "18:00",
+          "tables_libres": 7,
+          "complet": false
+        },
+        {
+          "heure": "18:30",
+          "tables_libres": 6,
+          "complet": false
+        },
+        {
+          "heure": "19:00",
+          "tables_libres": 7,
+          "complet": false
+        }
+      ]
+    }
+  ]
+}

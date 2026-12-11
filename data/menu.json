@@ -1,0 +1,184 @@
+[
+  {
+    "id": "cafe-turc",
+    "nom": "Café turc",
+    "categorie": "boissons-chaudes",
+    "prix": 3.5,
+    "vedette": true,
+    "badges": [],
+    "allergenes": [],
+    "image": "cafe-turc",
+    "description": "Café moulu très fin, préparé au zezwa, servi avec un verre d'eau.",
+    "details": "Notre café est torréfié à Tunis puis moulu à la demande, très fin. Il chauffe lentement dans le zezwa, le sable chaud, jusqu'à ce que la mousse monte. Servi avec un verre d'eau et un carré de chocolat."
+  },
+  {
+    "id": "capucin",
+    "nom": "Capucin",
+    "categorie": "boissons-chaudes",
+    "prix": 2.8,
+    "vedette": false,
+    "badges": [],
+    "allergenes": [
+      "lait"
+    ],
+    "image": "capucin",
+    "description": "Petit café serré coupé d'un nuage de lait mousseux.",
+    "details": "Le classique des terrasses tunisiennes : un expresso court et un trait de lait monté en mousse. Lait d'avoine possible sur demande."
+  },
+  {
+    "id": "the-menthe-pignons",
+    "nom": "Thé à la menthe et pignons",
+    "categorie": "boissons-chaudes",
+    "prix": 4.0,
+    "vedette": true,
+    "badges": [
+      "vegan"
+    ],
+    "allergenes": [
+      "fruits à coque"
+    ],
+    "image": "the-menthe",
+    "description": "Thé vert infusé à la menthe fraîche, servi avec des pignons grillés.",
+    "details": "Thé vert gunpowder, menthe fraîche du marché et pignons grillés à la poêle, servis dans le verre comme à la maison."
+  },
+  {
+    "id": "the-amandes",
+    "nom": "Thé aux amandes",
+    "categorie": "boissons-chaudes",
+    "prix": 4.5,
+    "vedette": false,
+    "badges": [
+      "vegan",
+      "nouveau"
+    ],
+    "allergenes": [
+      "fruits à coque"
+    ],
+    "image": "the-amandes",
+    "description": "Thé rouge sucré, garni d'amandes effilées grillées.",
+    "details": "La version d'hiver de notre thé : thé noir longuement infusé, sucre de canne et amandes effilées grillées au dernier moment."
+  },
+  {
+    "id": "citronnade",
+    "nom": "Citronnade maison",
+    "categorie": "boissons-fraiches",
+    "prix": 4.5,
+    "vedette": false,
+    "badges": [
+      "vegan",
+      "nouveau"
+    ],
+    "allergenes": [],
+    "image": "citronnade",
+    "description": "Citrons pressés, zeste, sucre de canne et feuilles de menthe.",
+    "details": "Citrons entiers mixés avec leur zeste, filtrés, sucrés au sucre de canne et parfumés à la menthe fraîche. Servie bien frappée."
+  },
+  {
+    "id": "jus-orange-maltaise",
+    "nom": "Jus d'orange maltaise",
+    "categorie": "boissons-fraiches",
+    "prix": 5.0,
+    "vedette": false,
+    "badges": [
+      "vegan"
+    ],
+    "allergenes": [],
+    "image": "jus-orange",
+    "description": "Oranges maltaises du Cap Bon pressées à la minute.",
+    "details": "De décembre à mars, l'orange maltaise du Cap Bon est à son meilleur : douce, peu acide, à la chair légèrement sanguine. Pressée devant vous."
+  },
+  {
+    "id": "bambalouni",
+    "nom": "Bambalouni",
+    "categorie": "douceurs",
+    "prix": 2.0,
+    "vedette": false,
+    "badges": [],
+    "allergenes": [
+      "gluten"
+    ],
+    "image": "bambalouni",
+    "description": "Beignet tunisien croustillant saupoudré de sucre.",
+    "details": "Pâte levée étirée à la main, frite minute et saupoudrée de sucre. À tremper dans un café turc, comme à Sidi Bou Saïd."
+  },
+  {
+    "id": "makroudh",
+    "nom": "Makroudh aux dattes",
+    "categorie": "douceurs",
+    "prix": 3.0,
+    "vedette": true,
+    "badges": [],
+    "allergenes": [
+      "gluten"
+    ],
+    "image": "makroudh",
+    "description": "Losange de semoule fourré à la pâte de dattes, trempé au miel.",
+    "details": "Semoule fine, huile d'olive et pâte de dattes deglet nour parfumée à la cannelle, puis un bain de miel. Fait chaque matin par Youssef."
+  },
+  {
+    "id": "kaak-warka",
+    "nom": "Kaak warka",
+    "categorie": "douceurs",
+    "prix": 3.5,
+    "vedette": false,
+    "badges": [],
+    "allergenes": [
+      "gluten",
+      "fruits à coque"
+    ],
+    "image": "kaak-warka",
+    "description": "Anneau de pâte fine fourré à la pâte d'amande et à l'eau de rose.",
+    "details": "Spécialité de Zaghouan : une pâte très fine roulée autour d'une farce d'amandes parfumée à l'eau de géranium et de rose."
+  },
+  {
+    "id": "brik-oeuf",
+    "nom": "Brik à l'œuf",
+    "categorie": "sale",
+    "prix": 6.5,
+    "vedette": false,
+    "badges": [],
+    "allergenes": [
+      "gluten",
+      "œuf",
+      "poisson"
+    ],
+    "image": "brik",
+    "description": "Feuille de malsouka croustillante, œuf coulant, thon, persil et câpres.",
+    "details": "Feuille de malsouka pliée en triangle autour d'un œuf entier, de thon, de persil et de câpres, puis frite. Servie avec un quartier de citron."
+  },
+  {
+    "id": "fricasse",
+    "nom": "Fricassé au thon",
+    "categorie": "sale",
+    "prix": 4.0,
+    "vedette": false,
+    "badges": [
+      "nouveau"
+    ],
+    "allergenes": [
+      "gluten",
+      "œuf",
+      "poisson"
+    ],
+    "image": "fricasse",
+    "description": "Petit pain frit garni de thon, harissa, œuf dur, olives et pomme de terre.",
+    "details": "Le petit pain frit de la rue tunisienne, garni de thon, d'harissa, de pomme de terre, d'œuf dur et d'olives. Harissa à part sur demande."
+  },
+  {
+    "id": "tartine-zaatar",
+    "nom": "Tartine zaatar et huile d'olive",
+    "categorie": "sale",
+    "prix": 3.5,
+    "vedette": false,
+    "badges": [
+      "vegan"
+    ],
+    "allergenes": [
+      "gluten",
+      "sésame"
+    ],
+    "image": "tartine-zaatar",
+    "description": "Pain tabouna grillé, huile d'olive de Sfax et zaatar.",
+    "details": "Pain tabouna cuit au four en terre, grillé, arrosé d'huile d'olive de Sfax et couvert de zaatar au sésame. Idéal pour travailler l'après-midi."
+  }
+]

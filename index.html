@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qahwa — Café-librairie dans la médina de Tunis</title>
+  <meta name="description" content="Qahwa, café-librairie au cœur de la médina de Tunis : café turc, douceurs maison, lectures et ateliers.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>
+        </svg>
+        Qahwa
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Accueil</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="evenements.html">Événements</a></li>
+          <li><a class="nav__link" href="reservation.html">Réserver</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions"></div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-titre">
+      <div class="hero__inner container">
+        <div>
+          <p class="hero__eyebrow">Café-librairie · Médina de Tunis</p>
+          <h1 class="hero__title" id="hero-titre">Un café, un livre, le temps de souffler.</h1>
+          <p class="hero__text">Café turc préparé au zezwa, douceurs maison et plus de mille livres à feuilleter, à deux pas de la Zitouna.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="menu.html">Voir le menu</a>
+            <a class="button button--ghost" href="reservation.html">Réserver une table</a>
+          </div>
+        </div>
+        <svg class="hero__art" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M80 30c-8 10 8 18 0 28M100 22c-8 10 8 18 0 28M120 30c-8 10 8 18 0 28" opacity=".6"/>
+          <path d="M40 80h110v50a40 40 0 0 1-40 40H80a40 40 0 0 1-40-40Z"/>
+          <path d="M150 95h10a20 20 0 0 1 0 40h-12"/>
+          <path d="M25 182h150"/>
+        </svg>
+      </div>
+    </section>
+
+    <div data-home>
+      <section class="section" aria-labelledby="specialites-titre">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" id="specialites-titre">Nos spécialités</h2>
+              <p class="section__intro">Les classiques de la maison, préparés comme à la maison.</p>
+            </div>
+            <a class="section__more" href="menu.html">Tout le menu <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="card-grid card-grid--3" data-home-dishes>
+        <li>
+          <article class="card card--featured" data-categorie="boissons-chaudes">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/cafe-turc-400.avif 400w, assets/images/menu/cafe-turc-800.avif 800w, assets/images/menu/cafe-turc-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/cafe-turc-400.webp 400w, assets/images/menu/cafe-turc-800.webp 800w, assets/images/menu/cafe-turc-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/cafe-turc-800.jpg" srcset="assets/images/menu/cafe-turc-400.jpg 400w, assets/images/menu/cafe-turc-800.jpg 800w, assets/images/menu/cafe-turc-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title"><a href="plat.html?id=cafe-turc">Café turc</a></h3>
+                <p class="card__price">3,500 DT</p>
+              </div>
+              <p class="card__text">Café moulu très fin, préparé au zezwa, servi avec un verre d&#x27;eau.</p>
+              <p class="visually-hidden">Catégorie : Boissons chaudes</p>
+              
+            </div>
+          </article>
+        </li><li>
+          <article class="card card--featured" data-categorie="boissons-chaudes">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/the-menthe-400.avif 400w, assets/images/menu/the-menthe-800.avif 800w, assets/images/menu/the-menthe-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/the-menthe-400.webp 400w, assets/images/menu/the-menthe-800.webp 800w, assets/images/menu/the-menthe-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/the-menthe-800.jpg" srcset="assets/images/menu/the-menthe-400.jpg 400w, assets/images/menu/the-menthe-800.jpg 800w, assets/images/menu/the-menthe-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title"><a href="plat.html?id=the-menthe-pignons">Thé à la menthe et pignons</a></h3>
+                <p class="card__price">4,000 DT</p>
+              </div>
+              <p class="card__text">Thé vert infusé à la menthe fraîche, servi avec des pignons grillés.</p>
+              <p class="visually-hidden">Catégorie : Boissons chaudes</p>
+              <ul class="card__badges" aria-label="Étiquettes"><li><span class="badge badge--vegan">Vegan</span></li></ul>
+            </div>
+          </article>
+        </li><li>
+          <article class="card card--featured" data-categorie="douceurs">
+            <picture class="card__picture">
+              <source type="image/avif" srcset="assets/images/menu/makroudh-400.avif 400w, assets/images/menu/makroudh-800.avif 800w, assets/images/menu/makroudh-1200.avif 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <source type="image/webp" srcset="assets/images/menu/makroudh-400.webp 400w, assets/images/menu/makroudh-800.webp 800w, assets/images/menu/makroudh-1200.webp 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw">
+              <img class="card__media" src="assets/images/menu/makroudh-800.jpg" srcset="assets/images/menu/makroudh-400.jpg 400w, assets/images/menu/makroudh-800.jpg 800w, assets/images/menu/makroudh-1200.jpg 1200w" sizes="(width >= 75rem) 18rem, (width >= 48rem) 45vw, 92vw" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <div class="card__top">
+                <h3 class="card__title"><a href="plat.html?id=makroudh">Makroudh aux dattes</a></h3>
+                <p class="card__price">3,000 DT</p>
+              </div>
+              <p class="card__text">Losange de semoule fourré à la pâte de dattes, trempé au miel.</p>
+              <p class="visually-hidden">Catégorie : Douceurs</p>
+              
+            </div>
+          </article>
+        </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt" aria-labelledby="evenements-titre">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" id="evenements-titre">Prochains événements</h2>
+              <p class="section__intro">Lectures le mardi, rencontres d'auteurs le jeudi, ateliers le samedi.</p>
+            </div>
+            <a class="section__more" href="evenements.html">Tous les événements <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="event-list" data-home-events>
+        <li>
+          <article class="event-item" data-type="lecture">
+            <time class="event-item__date" datetime="2026-12-15T19:00">
+              <span class="event-item__weekday">mar.</span>
+              <span class="event-item__day">15</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Lecture · Chaque mardi</p>
+              <h3 class="event-item__title">Soirée poésie : Abou el Kacem Chebbi</h3>
+              <p class="event-item__meta">
+                <span>19 h · 1 h 30</span>
+                <span>Avec Ines Gharbi</span>
+                <span>Gratuit</span>
+                <span>30 places</span>
+              </p>
+              <p class="event-item__text">Lecture à voix haute des poèmes de Chebbi, en arabe et en traduction française, suivie d&#x27;un échange autour d&#x27;un thé.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 3 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-15-soiree-poesie-abou-el-kacem-chebbi">Réserver<span class="visually-hidden"> : Soirée poésie : Abou el Kacem Chebbi</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="rencontre">
+            <time class="event-item__date" datetime="2026-12-17T18:30">
+              <span class="event-item__weekday">jeu.</span>
+              <span class="event-item__day">17</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Rencontre d'auteur · Chaque jeudi</p>
+              <h3 class="event-item__title">Rencontre avec Leïla Ben Amor : « Les Toits de la médina »</h3>
+              <p class="event-item__meta">
+                <span>18 h 30 · 1 h 30</span>
+                <span>Avec Leïla Ben Amor</span>
+                <span>Gratuit</span>
+                <span>40 places</span>
+              </p>
+              <p class="event-item__text">Leïla Ben Amor présente « Les Toits de la médina », premier roman sur trois générations de femmes d&#x27;une même maison. Échange avec le public puis séance de dédicaces.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--warning">Plus que 2 places</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-17-rencontre-leila-ben-amor-toits-medina">Réserver<span class="visually-hidden"> : Rencontre avec Leïla Ben Amor : « Les Toits de la médina »</span></a>
+            </div>
+          </article>
+        </li><li>
+          <article class="event-item" data-type="atelier">
+            <time class="event-item__date" datetime="2026-12-19T10:00">
+              <span class="event-item__weekday">sam.</span>
+              <span class="event-item__day">19</span>
+              <span class="event-item__month">déc.</span>
+            </time>
+            <div class="event-item__body">
+              <p class="event-item__type">Atelier · Chaque samedi</p>
+              <h3 class="event-item__title">Atelier latte art</h3>
+              <p class="event-item__meta">
+                <span>10 h · 2 h</span>
+                <span>Avec Sami Trabelsi</span>
+                <span>35,000 DT</span>
+                <span>8 places</span>
+              </p>
+              <p class="event-item__text">Apprenez à dessiner un cœur et une feuille dans la mousse de lait avec notre barista.</p>
+            </div>
+            <div class="event-item__actions">
+              <span class="badge badge--success">5 places libres</span>
+              <a class="button button--primary button--small" href="reservation.html?evenement=2026-12-19-atelier-latte-art">Réserver<span class="visually-hidden"> : Atelier latte art</span></a>
+            </div>
+          </article>
+        </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" aria-labelledby="lieu-titre">
+      <div class="container split">
+        <div>
+          <h2 class="section__title" id="lieu-titre">Un lieu pour lire</h2>
+          <p class="section__intro">Plus de 1 000 livres en arabe, en français et en anglais, à lire sur place ou à acheter.</p>
+          <ul class="feature-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2Z"/><path d="M20 19v3H6a2 2 0 0 1 0-4"/></svg><span>Romans, poésie, BD et beaux livres, renouvelés chaque mois par Ines.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 20h.01"/></svg><span>Wi-Fi gratuit pour travailler.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0Z"/><path d="M12 18v4"/></svg><span>Une prise à chaque table.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h3l5-5v10l-5-5H3Z"/><path d="M16 9l5 6M21 9l-5 6"/></svg><span>Un coin calme à l'étage, sans musique.</span></li>
+          </ul>
+        </div>
+        <picture>
+          <source type="image/avif" srcset="assets/images/lieu-librairie-400.avif 400w, assets/images/lieu-librairie-800.avif 800w, assets/images/lieu-librairie-1200.avif 1200w" sizes="(width >= 48rem) 26rem, 92vw">
+          <source type="image/webp" srcset="assets/images/lieu-librairie-400.webp 400w, assets/images/lieu-librairie-800.webp 800w, assets/images/lieu-librairie-1200.webp 1200w" sizes="(width >= 48rem) 26rem, 92vw">
+          <img class="split__art" src="assets/images/lieu-librairie-800.jpg" srcset="assets/images/lieu-librairie-400.jpg 400w, assets/images/lieu-librairie-800.jpg 800w, assets/images/lieu-librairie-1200.jpg 1200w" sizes="(width >= 48rem) 26rem, 92vw" alt="Illustration de la salle : étagères de livres colorés, porte bleue voûtée et table avec un café." width="800" height="600" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="avis-titre">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="avis-titre">Ils en parlent</h2>
+        </div>
+        <div class="quote-grid">
+          <figure class="quote">
+            <blockquote><p>« Le meilleur café turc de la médina, et on peut rester lire des heures. »</p></blockquote>
+            <figcaption>Mariem, étudiante</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>« Ambiance parfaite pour travailler. Le makroudh est une tuerie. »</p></blockquote>
+            <figcaption>Karim, développeur</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>« J&#x27;ai découvert trois auteurs tunisiens grâce au club de lecture. »</p></blockquote>
+            <figcaption>Salma, enseignante</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="infos-titre">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="infos-titre">Venir à Qahwa</h2>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horaires</h3>
+            <dl class="hours">
+              <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+              <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+            </dl>
+          </div>
+          <div class="info-card">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Adresse</h3>
+            <address>12, rue des Libraires<br>Médina, 1008 Tunis</address>
+            <p>À 3 minutes à pied de la mosquée Zitouna.</p>
+          </div>
+          <div class="info-card">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M8 20l-2 2M16 20l2 2M8.5 13.5h.01M15.5 13.5h.01"/></svg>Accès</h3>
+            <p>Métro léger « Place Barcelone », puis 10 minutes à pied.</p>
+            <p><a href="a-propos.html#acces">Voir le plan d'accès</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <section aria-labelledby="pied-adresse">
+          <h2 class="site-footer__title" id="pied-adresse">Qahwa</h2>
+          <address>
+            12, rue des Libraires<br>
+            Médina, 1008 Tunis<br>
+            <a href="tel:+21671000000">+216 71 000 000</a><br>
+            <a href="mailto:bonjour@qahwa.example">bonjour@qahwa.example</a>
+          </address>
+        </section>
+        <section aria-labelledby="pied-horaires">
+          <h2 class="site-footer__title" id="pied-horaires">Horaires</h2>
+          <dl class="site-footer__hours">
+            <dt>Lundi – samedi</dt><dd>8 h – 22 h</dd>
+            <dt>Dimanche</dt><dd>10 h – 20 h</dd>
+          </dl>
+        </section>
+        <nav aria-labelledby="pied-liens">
+          <h2 class="site-footer__title" id="pied-liens">Liens</h2>
+          <ul class="site-footer__list">
+            <li><a href="menu.html">Le menu</a></li>
+            <li><a href="evenements.html">Le programme des événements</a></li>
+            <li><a href="reservation.html">Réserver une table</a></li>
+            <li><a href="a-propos.html#acces">Plan d'accès</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__bottom">© <span data-year>2026</span> Qahwa — café-librairie fictif, projet étudiant. Adresse, téléphone et personnes sont inventés.</p>
+    </div>
+  </footer>
+
+  <div class="visually-hidden" aria-live="polite" id="annonces"></div>
+</body>
+</html>

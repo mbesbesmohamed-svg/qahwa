@@ -1,0 +1,27 @@
+/* Point d'entrée CSS.
+   1. layers.css déclare l'ORDRE des couches (en premier).
+   2. On importe chaque fichier dans sa couche. */
+@import url("layers.css");
+@import url("base/reset.css") layer(reset);
+@import url("tokens/primitives.css") layer(tokens);
+@import url("tokens/semantic.css") layer(tokens);
+@import url("base/base.css") layer(base);
+@import url("layout/container.css") layer(layout);
+@import url("layout/page.css") layer(layout);
+@import url("components/site-header.css") layer(components);
+@import url("components/theme-toggle.css") layer(components);
+@import url("components/button.css") layer(components);
+@import url("components/hero.css") layer(components);
+@import url("components/section.css") layer(components);
+@import url("components/card.css") layer(components);
+@import url("components/badge.css") layer(components);
+@import url("components/filter-bar.css") layer(components);
+@import url("components/event-item.css") layer(components);
+@import url("components/form-field.css") layer(components);
+@import url("components/team-card.css") layer(components);
+@import url("components/info-card.css") layer(components);
+@import url("components/dish.css") layer(components);
+@import url("components/site-footer.css") layer(components);
+@import url("utilities/utilities.css") layer(utilities);
+
+/* Rappel : @import doit rester AVANT toute autre règle dans ce fichier. */

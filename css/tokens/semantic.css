@@ -1,0 +1,75 @@
+/* NIVEAU 2 — Tokens sémantiques : nommés d'après leur RÔLE.
+   Ils pointent vers les primitives. Le mode sombre ne change QUE ce fichier.
+   Contrastes vérifiés (texte ≥ 4.5:1) dans les deux thèmes. */
+:root {
+  --color-bg: var(--brown-50);
+  --color-surface: var(--white);
+  --color-surface-alt: var(--brown-100);
+  --color-text: var(--brown-900);          /* ~16:1 sur le fond */
+  --color-text-muted: var(--brown-700);    /* ~9:1 */
+  --color-primary: var(--brown-500);       /* bouton : texte blanc ~5.6:1 */
+  --color-primary-hover: var(--brown-700);
+  --color-on-primary: var(--white);
+  --color-accent: var(--olive-500);
+  --color-link: var(--brown-700);
+  --color-border: var(--brown-200);
+  --color-focus: var(--olive-500);
+  --color-error: var(--red-600);
+  --color-hero-from: var(--brown-800);
+  --color-hero-to: var(--brown-500);
+  --color-on-hero: var(--brown-50);
+  --color-hero-accent: var(--brown-300);       /* sur fond toujours sombre */
+  --color-hero-button: var(--brown-300);       /* texte brun foncé ~7.7:1 */
+  --color-hero-button-hover: var(--brown-100);
+  --color-on-hero-button: var(--brown-900);
+  --color-success: var(--green-700);
+  --color-warning: var(--amber-700);
+  --color-vegan: var(--olive-500);
+  --color-new: var(--brown-700);
+}
+
+/* Valeurs sombres, définies une seule fois dans un « mixin » de variables */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: var(--brown-900);
+    --color-surface: var(--brown-800);
+    --color-surface-alt: var(--brown-850);
+    --color-text: var(--brown-50);
+    --color-text-muted: var(--brown-200);
+    --color-primary: var(--brown-300);       /* texte brun foncé ~7.7:1 */
+    --color-primary-hover: var(--brown-200);
+    --color-on-primary: var(--brown-900);
+    --color-accent: var(--olive-300);
+    --color-link: var(--brown-300);
+    --color-border: var(--brown-700);
+    --color-focus: var(--olive-300);
+    --color-error: var(--red-300);
+    --color-hero-from: #1a100a;
+    --color-hero-to: var(--brown-800);
+    --color-success: var(--green-200);
+    --color-warning: var(--amber-200);
+    --color-vegan: var(--olive-300);
+    --color-new: var(--brown-300);
+  }
+}
+:root[data-theme="dark"] {
+  --color-bg: var(--brown-900);
+  --color-surface: var(--brown-800);
+  --color-surface-alt: var(--brown-850);
+  --color-text: var(--brown-50);
+  --color-text-muted: var(--brown-200);
+  --color-primary: var(--brown-300);
+  --color-primary-hover: var(--brown-200);
+  --color-on-primary: var(--brown-900);
+  --color-accent: var(--olive-300);
+  --color-link: var(--brown-300);
+  --color-border: var(--brown-700);
+  --color-focus: var(--olive-300);
+  --color-error: var(--red-300);
+  --color-hero-from: #1a100a;
+  --color-hero-to: var(--brown-800);
+  --color-success: var(--green-200);
+  --color-warning: var(--amber-200);
+  --color-vegan: var(--olive-300);
+  --color-new: var(--brown-300);
+}

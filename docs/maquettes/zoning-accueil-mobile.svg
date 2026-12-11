@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 6567" width="390" height="6567" font-family="system-ui, sans-serif">
+<rect width="390" height="6567" fill="#faf6f1"/>
+<text x="8" y="6559" font-size="11" fill="#5a3a22">Zoning accueil — mobile (390 px)</text>
+<rect x="26" y="1025.015625" width="338" height="379.65625" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="1432.671875" width="338" height="431.0625" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="1891.734375" width="338" height="379.65625" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="2562.671875" width="338" height="363.703125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="2946.375" width="338" height="450.171875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="3416.546875" width="338" height="298.03125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="4625.0625" width="338" height="160.703125" fill="#2f6fa3" fill-opacity=".06" stroke="#2f6fa3" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="4813.765625" width="338" height="160.703125" fill="#2f6fa3" fill-opacity=".06" stroke="#2f6fa3" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5002.46875" width="338" height="160.703125" fill="#2f6fa3" fill-opacity=".06" stroke="#2f6fa3" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5360.828125" width="338" height="133.75" fill="#2f6fa3" fill-opacity=".06" stroke="#2f6fa3" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5522.578125" width="338" height="189.5" fill="#2f6fa3" fill-opacity=".06" stroke="#2f6fa3" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5740.078125" width="338" height="163.625" fill="#2f6fa3" fill-opacity=".06" stroke="#2f6fa3" stroke-dasharray="6 4" rx="6"/>
+<rect x="1" y="1" width="388" height="83" fill="#8b5e3c" fill-opacity=".10" stroke="#8b5e3c" stroke-width="2" rx="4"/>
+<rect x="6" y="5" width="264.8" height="20" fill="#8b5e3c" rx="3"/><text x="11" y="20" font-size="13" fill="#fff" font-weight="600">En-tête : logo + navigation + thème</text>
+<rect x="1" y="86" width="388" height="712.734375" fill="#5a3a22" fill-opacity=".10" stroke="#5a3a22" stroke-width="2" rx="4"/>
+<rect x="6" y="90" width="330.32000000000005" height="20" fill="#5a3a22" rx="3"/><text x="11" y="105" font-size="13" fill="#fff" font-weight="600">Bannière (hero) : titre, accroche, 2 boutons</text>
+<rect x="25" y="1024.015625" width="340" height="1248.375" fill="#b3261e" fill-opacity=".10" stroke="#b3261e" stroke-width="2" rx="4"/>
+<rect x="30" y="1028.015625" width="126.48000000000002" height="20" fill="#b3261e" rx="3"/><text x="35" y="1043.015625" font-size="13" fill="#fff" font-weight="600">Grille de cartes</text>
+<rect x="25" y="2561.671875" width="340" height="1153.90625" fill="#b3261e" fill-opacity=".10" stroke="#b3261e" stroke-width="2" rx="4"/>
+<rect x="30" y="2565.671875" width="141.04000000000002" height="20" fill="#b3261e" rx="3"/><text x="35" y="2580.671875" font-size="13" fill="#fff" font-weight="600">Liste d'événements</text>
+<rect x="25" y="3845.578125" width="340" height="582.828125" fill="#2f6fa3" fill-opacity=".10" stroke="#2f6fa3" stroke-width="2" rx="4"/>
+<rect x="30" y="3849.578125" width="155.60000000000002" height="20" fill="#2f6fa3" rx="3"/><text x="35" y="3864.578125" font-size="13" fill="#fff" font-weight="600">Texte + illustration</text>
+<rect x="25" y="4624.0625" width="340" height="540.109375" fill="#2f6fa3" fill-opacity=".10" stroke="#2f6fa3" stroke-width="2" rx="4"/>
+<rect x="30" y="4628.0625" width="97.36000000000001" height="20" fill="#2f6fa3" rx="3"/><text x="35" y="4643.0625" font-size="13" fill="#fff" font-weight="600">Avis clients</text>
+<rect x="25" y="5359.828125" width="340" height="544.875" fill="#2f6fa3" fill-opacity=".10" stroke="#2f6fa3" stroke-width="2" rx="4"/>
+<rect x="30" y="5363.828125" width="162.88000000000002" height="20" fill="#2f6fa3" rx="3"/><text x="35" y="5378.828125" font-size="13" fill="#fff" font-weight="600">Blocs infos pratiques</text>
+<rect x="1" y="5970.703125" width="388" height="595.59375" fill="#8b5e3c" fill-opacity=".10" stroke="#8b5e3c" stroke-width="2" rx="4"/>
+<rect x="6" y="5974.703125" width="293.92" height="20" fill="#8b5e3c" rx="3"/><text x="11" y="5989.703125" font-size="13" fill="#fff" font-weight="600">Pied de page : adresse, horaires, liens</text>
+</svg>

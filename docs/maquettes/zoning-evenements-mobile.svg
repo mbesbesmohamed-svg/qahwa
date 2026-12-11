@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 9395" width="390" height="9395" font-family="system-ui, sans-serif">
+<rect width="390" height="9395" fill="#faf6f1"/>
+<text x="8" y="9387" font-size="11" fill="#5a3a22">Zoning evenements — mobile (390 px)</text>
+<rect x="26" y="493.90625" width="338" height="363.703125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="877.609375" width="338" height="450.171875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="1347.78125" width="338" height="298.03125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="1665.8125" width="338" height="320.421875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="2006.234375" width="338" height="427.78125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="2454.015625" width="338" height="292.53125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="2766.546875" width="338" height="362.203125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="3148.75" width="338" height="427.78125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="3596.53125" width="338" height="341.3125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="3957.84375" width="338" height="318.921875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="4296.765625" width="338" height="448.671875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="4765.4375" width="338" height="318.921875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5104.359375" width="338" height="339.8125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5464.171875" width="338" height="448.671875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="5932.84375" width="338" height="292.53125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="6245.375" width="338" height="341.3125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="6606.6875" width="338" height="427.78125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="7054.46875" width="338" height="318.921875" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="7393.390625" width="338" height="339.8125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="7753.203125" width="338" height="405.390625" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="26" y="8178.59375" width="338" height="292.53125" fill="#b3261e" fill-opacity=".06" stroke="#b3261e" stroke-dasharray="6 4" rx="6"/>
+<rect x="1" y="1" width="388" height="83" fill="#8b5e3c" fill-opacity=".10" stroke="#8b5e3c" stroke-width="2" rx="4"/>
+<rect x="6" y="5" width="264.8" height="20" fill="#8b5e3c" rx="3"/><text x="11" y="20" font-size="13" fill="#fff" font-weight="600">En-tête : logo + navigation + thème</text>
+<rect x="1" y="86" width="388" height="198.515625" fill="#5a3a22" fill-opacity=".10" stroke="#5a3a22" stroke-width="2" rx="4"/>
+<rect x="6" y="90" width="250.24" height="20" fill="#5a3a22" rx="3"/><text x="11" y="105" font-size="13" fill="#fff" font-weight="600">Titre de page (h1) + introduction</text>
+<rect x="25" y="326.515625" width="340" height="94" fill="#6b7a3a" fill-opacity=".10" stroke="#6b7a3a" stroke-width="2" rx="4"/>
+<rect x="30" y="330.515625" width="60.96000000000001" height="20" fill="#6b7a3a" rx="3"/><text x="35" y="345.515625" font-size="13" fill="#fff" font-weight="600">Filtres</text>
+<rect x="25" y="492.90625" width="340" height="7979.21875" fill="#b3261e" fill-opacity=".10" stroke="#b3261e" stroke-width="2" rx="4"/>
+<rect x="30" y="496.90625" width="141.04000000000002" height="20" fill="#b3261e" rx="3"/><text x="35" y="511.90625" font-size="13" fill="#fff" font-weight="600">Liste d'événements</text>
+<rect x="1" y="8798.265625" width="388" height="595.59375" fill="#8b5e3c" fill-opacity=".10" stroke="#8b5e3c" stroke-width="2" rx="4"/>
+<rect x="6" y="8802.265625" width="293.92" height="20" fill="#8b5e3c" rx="3"/><text x="11" y="8817.265625" font-size="13" fill="#fff" font-weight="600">Pied de page : adresse, horaires, liens</text>
+</svg>

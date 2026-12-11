@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Brik à l’œuf triangulaire et citron">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3261e"/><stop offset="1" stop-color="#5a1a12"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="680" cy="110" r="140" fill="#ffffff" opacity=".08"/>
+  <ellipse cx="400" cy="500" rx="250" ry="34" fill="#000" opacity=".15"/>
+<ellipse cx="400" cy="460" rx="250" ry="40" fill="#f4ece2"/><path d="M220 430L400 220l180 210z" fill="#e0a64a" stroke="#a8691f" stroke-width="8" stroke-linejoin="round"/><path d="M280 400l120-120 120 120z" fill="#f2c46e" opacity=".7"/><path d="M560 300c40 0 60 30 40 60l-50-10z" fill="#f6e04b"/><g fill="#4f7a2e"><circle cx="320" cy="455" r="9"/><circle cx="350" cy="465" r="7"/><circle cx="470" cy="460" r="8"/></g>
+</svg>

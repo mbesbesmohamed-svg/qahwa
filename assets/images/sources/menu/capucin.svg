@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Capucin avec mousse de lait">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5e3c"/><stop offset="1" stop-color="#5a3a22"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="680" cy="110" r="140" fill="#ffffff" opacity=".08"/>
+  <ellipse cx="400" cy="500" rx="250" ry="34" fill="#000" opacity=".15"/>
+<g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".55"><path d="M350 150c-20 25 20 45 0 70"/><path d="M400 130c-20 25 20 45 0 70"/><path d="M450 150c-20 25 20 45 0 70"/></g><ellipse cx="400" cy="465" rx="230" ry="40" fill="#f4ece2"/>
+  <path d="M250 260h300v104.50000000000001a150.0 85.5 0 0 1 -300 0z" fill="#faf6f1"/>
+  <ellipse cx="400" cy="260" rx="150.0" ry="26" fill="#e2d2bf"/>
+  <path d="M550 290h25a45 45 0 0 1 0 90h-30" fill="none" stroke="#faf6f1" stroke-width="22"/>
+</svg>
