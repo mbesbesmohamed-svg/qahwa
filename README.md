@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Qahwa ☕ — café-librairie (projet fictif)
 
 Site vitrine d'un café-librairie fictif à Tunis : menu, événements (lectures, ateliers), réservation.
@@ -64,3 +65,6 @@ qahwa/
 | B | menu, plat | card, badge, `menu-list.js` (JSON) | rapport de présentation |
 | C | reservation | form-field, button, `form.js` (validation + aria-live) | rapport IA |
 | D | evenements | event-item, footer, `theme.js` (clair/sombre) | checklist a11y + W3C |
+=======
+# qahwa
+>>>>>>> 2a498b25f0327145a19677c10da5718dc4163456
